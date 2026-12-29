@@ -24,7 +24,7 @@ export const options = {
     },
   },
   thresholds: {
-    'http_req_duration{operacao:listagem}': ['p(95)<500'],
+    'http_req_duration{operacao:listagems}': ['p(95)<500'],
     'http_req_duration{operacao:filtro}': ['p(95)<300'],
     'http_req_duration{operacao:kanban}': ['p(95)<500'],
     http_req_failed: ['rate<0.01'],
