@@ -5,7 +5,7 @@ CREATE TYPE "StatusRegistro" AS ENUM ('ativo', 'inativo');
 CREATE TYPE "Perfil" AS ENUM ('colaborador', 'gestor', 'administrador_tenant', 'administrador_plataforma');
 
 -- CreateEnum
-CREATE TYPE "Prioridade" AS ENUM ('baixa', 'media', 'alta', 'urgente');
+CREATE TYPE "Prioridade" AS ENUM ('baixa', 'media', 'alta', 'urgentes');
 
 -- CreateTable
 CREATE TABLE "tenants" (
